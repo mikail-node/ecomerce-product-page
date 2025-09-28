@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    position: relative;
+}
+nav{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-evenly;
+    padding-top: 15px;
+}
+nav .clicks{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin-left: -200px;
+    
+}
+.clicks li a{
+    text-decoration: none;
+    color: hsl(220, 13%, 13%);
+    font-size: 16px;
+}
+
+
+.dp{
+    width: 40px;
+    margin-left: 30px;
+}
+.image-overlay{
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.568);
+    height: 100vh;
+    width: 100%;
+    z-index: 10;
+    text-align: center;
+    /* display: none; */
+}
+.image-overlay .top-img{
+    width: 30%;
+    margin: 50px 100px 20px;
+    border-radius: 10px;
+    
+}
+.overlay-grid{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    
+}
+.overlay-grid img{
+    width: 50px;
+    border-radius: 12px;
+}
+.container{
+    display: flex;
+    padding: 50px;
+    /* margin: 50px; */
+    margin-left: 180px;
+}
+.highlight{
+    position: relative;
+    background-color: black;
+}
+.highlight .high{
+    position: absolute;
+    background-color: black;
+}
+
+.product-image {
+    position: relative;
+    flex: 1 1 50%;
+}
+.product-image img{
+    width: 330px;
+    border-radius: 25px;
+}
+.product-details{
+    flex: 1 1 50%;
+    padding: 30px;
+    margin: 40px;
+    margin-left: -250px;
+}
+.product-details h6{
+    color: hsl(220, 13%, 13%);
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+.product-details h1{
+    margin-bottom: 30px;
+    color: hsl(0, 0%, 0%);
+}
+.product-details p{
+    color: hsl(220, 13%, 13%);
+    margin-bottom: 15px;
+}
+.product-details h4{
+    color: hsl(0, 0%, 0%);
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.discount{
+    background-color: hsl(220, 13%, 13%);
+    color: white;
+    border-radius: 4px;
+    font-size: 15px;
+    padding: 5px;   
+}
+span{
+    font-size: smaller;
+}
+.grid{
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+}
+.grid img{
+    width: 50px;
+    border-radius: 10px;
+}
+
+
+.add-cart{
+    display: flex;
+    margin-top: 15px;   
+}
+.add-cart h4{
+    margin: 5px;
+   padding: 10px; 
+   color: black;
+   background-color:hsl(220, 14%, 75%); 
+   border: none;
+   margin-left: -5px;
+}
+button{   
+   margin: 5px;
+   padding: 10px; 
+   color: hsl(26, 100%, 55%);
+   background-color:hsl(220, 14%, 75%); 
+   border: none;
+   margin-left: -5px;
+   font-size: 16px;
+}
+
+.add-to-cart-btn{
+    background-color: hsl(26, 100%, 55%);
+    border-radius: 15px;
+}
+.add-to-cart-btn button{
+    background-color: hsl(26, 100%, 55%);
+}
